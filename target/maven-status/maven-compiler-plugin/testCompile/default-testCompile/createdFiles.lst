@@ -1,0 +1,4 @@
+testCases/TC001_AccountRegistrationTest.class
+pageObjects/HomePage.class
+pageObjects/BasePage.class
+pageObjects/AccountRegistrationPage.class

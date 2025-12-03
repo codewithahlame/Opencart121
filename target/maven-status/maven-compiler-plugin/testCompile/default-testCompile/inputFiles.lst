@@ -1,0 +1,12 @@
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/pageObjects/AccountRegistrationPage.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/pageObjects/BasePage.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/pageObjects/HomePage.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/pageObjects/LoginPage.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/pageObjects/MyAccountPage.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/testBase/BaseClass.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/testCases/TC001_AccountRegistrationTest.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/testCases/TC002_LoginTest.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/testCases/TC003_LoginDDT.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/utilities/DataProviders.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/utilities/ExcelUtility.java
+/Users/ahlamsbai/eclipse/OpencartV12/src/test/java/utilities/ExtentReportManager.java
